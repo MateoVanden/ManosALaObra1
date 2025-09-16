@@ -1,0 +1,156 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #fff;
+}
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: #fff;
+  padding-top: 40px;
+}
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  letter-spacing: 1px;
+  font-weight: 500;
+}
+.input-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 10px;
+}
+input[type="text"] {
+  padding: 0.7rem 1rem;
+  font-size: 1.1rem;
+  border: 2px solid #222;
+  border-radius: 0;
+  width: 350px;
+  outline: none;
+  box-sizing: border-box;
+}
+button {
+  padding: 0.7rem 2.5rem;
+  font-size: 1.1rem;
+  border: 2px solid #222;
+  border-radius: 0;
+  background: #fff;
+  color: #222;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+  margin-left: 0;
+}
+button:hover {
+  background: #222;
+  color: #fff;
+}
+.task-list {
+  width: 500px;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  border: 2px solid #222;
+  border-radius: 0;
+  background: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+  box-sizing: border-box;
+}
+.task-item input[type="checkbox"] {
+  margin-right: 1rem;
+  width: 22px;
+  height: 22px;
+  accent-color: #222;
+}
+.task-text {
+  flex: 1;
+  text-align: left;
+  font-size: 1.1rem;
+  word-break: break-word;
+}
+.task-text.completed {
+  text-decoration: line-through;
+  color: #222;
+  opacity: 0.7;
+}
+.delete-btn {
+  background: none;
+  border: none;
+  color: #222;
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-left: 1rem;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+}
+.delete-btn:hover {
+  color: #d11a2a;
+}
+@media (max-width: 600px) {
+  .task-list {
+    width: 100%;
+  }
+  input[type="text"] {
+    width: 100%;
+  }
+}
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
